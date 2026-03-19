@@ -76,16 +76,6 @@
 - Simulates **heat distribution & airflow in cities**
 - Decision engine for evaluating building impact
 - Built using Python + Three.js + visualization tools
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KavinRajNV&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KavinRajNV&theme=tokyonight" />
-</p>
-
 ---
 
 ## 📫 Connect With Me
